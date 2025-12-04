@@ -1,0 +1,21 @@
+function submitForm() {
+    const form = document.getElementById('registration-form');
+    const formData = new FormData();
+
+    const studentData = {
+        name: formData.get('name'),
+        email: formData.get('email'),
+        phone: formData.get('phone'),
+        dob: formData.get('dob'),
+        gender: formData.get('gender'),
+        interests: formData.getAll('interests'),
+        address: formData.get('address'),
+
+    
+    };
+
+
+    console.log('Student Data:', studentData);
+
+    alert(`Thank you, ${studentData.name}! Your registration is submitted.`);
+}

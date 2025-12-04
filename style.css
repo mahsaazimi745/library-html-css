@@ -1,0 +1,130 @@
+/* Reset styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body Styling */
+body {
+    font-family: 'Arial', sans-serif;
+    background: url('https://m.media-amazon.com/images/I/81AAQWoQ5CL._AC_SX425_.jpg') no-repeat center center fixed;
+    background-size: cover;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Form Container */
+.form-container {
+    width: 80%;  /* عرض فرم کوچکتر */
+    max-width: 250px; /* حداکثر عرض فرم */
+    background-image: url('https://example.com/book-image.jpg'); /* پس‌زمینه‌ی کتاب */
+    background-size: cover;
+    background-position: center;
+    padding: 12px; /* پدینگ کم‌تر */
+    border-radius: 8px; /* گوشه‌های گرد کم‌تر */
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.2);
+    animation: fadeIn 0.8s ease-in-out;
+    color: #fff; /* رنگ متن داخل فرم روشن‌تر */
+    font-size: 12px; /* سایز فونت کوچک‌تر */
+    backdrop-filter: blur(5px); /* بلور کمتر برای پس‌زمینه */
+}
+
+/* Form Header */
+.form-container h2 {
+    text-align: center;
+    font-size: 16px; /* سایز عنوان کم‌تر */
+    margin-bottom: 10px;
+    color: #fff;
+    font-weight: bold;
+}
+
+.form-container p {
+    text-align: center;
+    font-size: 10px; /* سایز متن توضیحی کم‌تر */
+    margin-bottom: 10px;
+    color: #ddd;
+}
+
+/* Form Group */
+.form-group {
+    margin-bottom: 6px; /* فاصله کم‌تر بین فیلدها */
+}
+
+.form-group label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 4px;
+    font-size: 14px; /* سایز بزرگ‌تر برای لیبل‌ها */
+    color: #ff6347; /* رنگ قرمز پررنگ */
+}
+
+/* Input Fields */
+.form-group input, 
+.form-group textarea, 
+.form-group select {
+    width: 100%;
+    padding: 6px; /* پدینگ کم‌تر برای فیلدها */
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 10px; /* سایز متن داخل فیلدها کم‌تر */
+    outline: none;
+    transition: border-color 0.3s ease;
+    background-color: rgba(255, 255, 255, 0.8); /* پس‌زمینه روشن برای فیلدها */
+}
+
+.form-group input:focus, 
+.form-group textarea:focus, 
+.form-group select:focus {
+    border-color: #6c63ff;
+}
+
+/* Button */
+button {
+    width: 100%;
+    padding: 6px; /* ارتفاع کم‌تر */
+    background-color: #6c63ff;
+    border: none;
+    border-radius: 4px;
+    font-size: 10px; /* سایز فونت کم‌تر */
+    font-weight: bold;
+    color: white;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+button:hover {
+    background-color: #5145cd;
+}
+
+/* Media Queries */
+@media (max-width: 768px) {
+    .form-container {
+        width: 90%; /* افزایش عرض برای صفحه‌های کوچک */
+        max-width: 250px;
+        padding: 10px;
+    }
+
+    .form-container h2 {
+        font-size: 14px;
+    }
+
+    .form-container p {
+        font-size: 9px;
+    }
+}
+
+/* Animations */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(-15px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
